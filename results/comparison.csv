@@ -1,0 +1,12 @@
+Metric,Original CLIP,Full Fine-Tuning,LoRA
+Training loss,—,N/A (Skipped),0.2022
+Validation loss,—,N/A (Skipped),0.2364
+Test loss,2.3256,N/A (Skipped),0.6393
+Image-to-text R@1,53.95%,N/A (Skipped),58.24%
+Image-to-text R@5,80.56%,N/A (Skipped),86.90%
+Text-to-image R@1,53.71%,N/A (Skipped),60.71%
+Text-to-image R@5,80.40%,N/A (Skipped),85.26%
+Trainable parameters,0,N/A (Skipped),"491,520"
+Trainable percentage,0%,N/A (Skipped),0.3239%
+Training time (seconds),—,N/A (Skipped),82.33
+Checkpoint size (MB),—,N/A (Skipped),5.37
