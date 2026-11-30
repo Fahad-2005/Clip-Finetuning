@@ -3,7 +3,7 @@
 ## Overview
 This repository contains the implementation, evaluation results, and report for parameter-efficient fine-tuning of OpenAI's `clip-vit-base-patch32` using **Low-Rank Adaptation (LoRA)** on Flickr8k, evaluated both in-domain (Flickr8k test set) and out-of-domain (800 custom vehicle image-text pairs).
 
-> **Note:** Per the updated assignment guidelines permitting selection of a single fine-tuning method, **LoRA** was implemented and **Full Fine-Tuning** was skipped (`N/A`).
+
 
 ## Repository Structure
 ```text
